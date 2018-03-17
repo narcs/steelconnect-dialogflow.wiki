@@ -4,6 +4,7 @@
 * Get design and any other documents
 * Work out specific work activities and confirm with Shannon
 * Get Shannon to re-explain SteelConnect (sites, zones, WANs, uplinks, routing, etc.) in more detail.
+* Discuss hard-coded credentials. See issues [1](https://github.com/narcs/steelconnect-dialogflow/issues/1) and [2](https://github.com/narcs/steelconnect-dialogflow/issues/2)
 
 ### Before the meeting
 1. Learn SteelConnect, e.g. terminology
