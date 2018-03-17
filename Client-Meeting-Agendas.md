@@ -10,4 +10,4 @@
 2. Run previous student app and get familiar with code
 3. Learn SteelConnect API
 4. Get familiar with Google Dialogflow
-** https://dialogflow.com/docs/getting-started/basics
+  * https://dialogflow.com/docs/getting-started/basics
