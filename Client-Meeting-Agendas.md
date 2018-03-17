@@ -3,7 +3,7 @@
 ### Agenda
 * Get design and any other documents
 * Work out specific work activities and confirm with Shannon
-* Get Shannon to re-explain his sites, WANS, etc
+* Get Shannon to re-explain SteelConnect (sites, zones, WANs, uplinks, routing, etc.) in more detail.
 
 ### Before the meeting
 1. Learn SteelConnect, e.g. terminology
