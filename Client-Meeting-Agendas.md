@@ -1,7 +1,7 @@
 ## 22/03/2018 - 12:00pm
 
 ### Agenda
-* Get design and any other documents
+* Get design and any other documents (from previous students)
 * Work out specific work activities and confirm with Shannon
 * Ask Shannon to confirm our understanding of SteelConnect (sites, zones, WANs, uplinks, routing, etc.).
 * Discuss hard-coded credentials. See issues [1](https://github.com/narcs/steelconnect-dialogflow/issues/1) and [2](https://github.com/narcs/steelconnect-dialogflow/issues/2)
