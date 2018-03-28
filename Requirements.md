@@ -17,11 +17,15 @@ Given an organisation ID:
 - List sites
 - List WANs
 - List zones
-- List nodes
+- List nodes(?)
 - Create site
 - Create appliance
 - Create WAN
 - Create uplink
+- Delete sites
+- Delete WANs
+- Delete zones
+- Delete nodes(?)
 
 
 ## Basic Integration
