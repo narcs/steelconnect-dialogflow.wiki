@@ -29,7 +29,7 @@ Given an organisation ID:
 
 
 ## Basic Integration
-Commands such as "Create a <site-type> in <location>", "Show me all sites", "Create a WAN called <wan-name>", "Create an uplink from <site-name> to <wan-name>", etc. should invoke the respective SteelConnect API call.
+Commands such as "Create a *site-type* in *location*", "Show me all sites", "Create a WAN called *wan-name*", "Create an uplink from *site-name* to *wan-name*", etc. should invoke the respective SteelConnect API call.
 
 
 ## Advanced Integration
