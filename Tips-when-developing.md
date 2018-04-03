@@ -4,3 +4,4 @@ When you run into a problem and finally fix it, share how you did it here!
 - When testing listing WANs, even though it worked locally using JSON from the Dialogflow test console and running the app via `dev_appserver.py`, I kept getting the default message from my Telegram bot. 
   - Don't forget to enable "Enable webhook call for this intent" under Fulfillment when editing the intent, otherwise the webhook won't even be called.
 - To see exceptions and tracebacks in the console while running the app under `dev_appserver.py`, in `app.py` you can add `app.debug = True` under `app = Flask(__name__)`.
+- If you deploy to App Engine frequently, you may run into a message which says you have 15 versions and can't deploy any more. You can list uploaded versions with `gcloud app versions list` and delete them with `gcloud app versions delete <version> [version] ...`. I haven't figured out how to delete all but the latest, or delete the old one while deploying, yet.
